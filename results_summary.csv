@@ -1,0 +1,8 @@
+metric,value
+test_accuracy,0.9825
+test_macro_f1,0.9821
+fake_recall,0.96
+real_recall,1.0
+gray_accuracy,0.9605
+gray_macro_f1,0.9595
+t5_faithfulness_percent,100.0
